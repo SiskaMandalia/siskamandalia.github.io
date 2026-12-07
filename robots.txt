@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siskamandalia.github.io/sitemap.xml
